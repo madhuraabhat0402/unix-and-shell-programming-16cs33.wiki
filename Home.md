@@ -1,4 +1,4 @@
-Welcome to the unix-and-shell-programming-16cs33 
+ unix-and-shell-programming-16cs33 
 NAME
 getfacl - get file access control lists  
 SYNOPSIS
@@ -24,6 +24,11 @@ Do not print effective rights comments.
 Skip files that only have the base ACL entries (owner, group, others).
 -R, --recursive
 List the ACLs of all files and directories recursively.
+
+
+
+
+
 
 
 
